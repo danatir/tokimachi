@@ -1,0 +1,46 @@
+name: Take something down / 削除の依頼
+description: Ask for a picture, a text or a whole listing to be removed. 画像や情報の削除をお願いするフォームです。
+title: "Take down: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public: anyone can read it. Please leave out phone numbers, home addresses and anything private.
+
+        このフォームの内容は誰でも読めます。電話番号や住所などは書かないでください。日本語で大丈夫です。
+  - type: input
+    id: listing
+    attributes:
+      label: Which listing? / どの掲載ですか
+      description: Open the listing on Tokimachi, press Share and paste the link. Its name is fine too. 掲載の「Share」を押してリンクを貼るか、名前を書いてください。
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What should go? / 何を削除しますか
+      options:
+        - The picture / 画像
+        - The text / 文章
+        - The whole listing / 掲載全体
+        - Everything from one website or account / サイトやアカウントの掲載すべて
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who are you? / 掲載内容との関係
+      options:
+        - I made it or own the rights / 作者・権利者
+        - I work for the shop, brand or organizer / お店・ブランド・主催者
+        - I am in the picture / 写っている本人
+        - Someone else / その他
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Anything else? / その他
+      description: A link to the original page or post helps. 元のページのリンクがあると助かります。
+    validations:
+      required: false
