@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<title>Accessibility on Tokimachi</title>
+<meta name="description" content="How Tokimachi works with a keyboard, a screen reader, large text and high contrast, its settings, and its known limits.">
+<link rel="canonical" href="https://danatir.github.io/tokimachi/accessibility.html">
+<meta name="author" content="Dan Atir">
+<meta name="robots" content="index, follow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Tokimachi">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tokimachi">
+<meta property="og:title" content="Accessibility on Tokimachi">
+<meta property="og:description" content="How Tokimachi works with a keyboard, a screen reader, large text and high contrast, its settings, and its known limits.">
+<meta property="og:url" content="https://danatir.github.io/tokimachi/accessibility.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://danatir.github.io/tokimachi/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tokimachi logo, a calendar with a red torii gate, and the words: Events, pop-ups and shops in Tokyo">
+<meta name="twitter:card" content="summary_large_image">
+<script src="settings.js?v=37417de4"></script>
+<link rel="stylesheet" href="style.css?v=f7956ae8">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="./" aria-label="Tokimachi, back to the list"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><g class="cal"><rect x="3.5" y="6" width="25" height="23" rx="3.5"/><path d="M3.5 12h25M10.5 3.5v5M21.5 3.5v5"/></g><path class="torii" d="M8.5 16.2Q16 14.6 23.5 16.2M10.5 19.3h11M12.5 16v10M19.5 16v10M16 15.4v3.9"/></svg></span><span class="logo-text">Tokimachi</span></a>
+    <button type="button" class="a11y-btn" data-access="open" aria-haspopup="dialog" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle class="dot" cx="12" cy="7.4" r="1.3"/><path d="M7.2 10.2q4.8 1.2 9.6 0M12 10.9v3.2M12 14.1l-2.3 4M12 14.1l2.3 4"/></svg>
+      <span>Accessibility</span>
+    </button>
+  </div>
+</header>
+<main id="main" class="page prose" tabindex="-1">
+<h1 class="page-title">Accessibility</h1>
+<p class="updated">Last changed: <time datetime="2026-12-17">December 17, 2026</time></p>
+<p>Tokimachi should work for everyone, including people who use a keyboard, a screen reader, large text or a still page. The aim is the <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">Web Content Accessibility Guidelines (WCAG) 2.2<span class="vh"> (opens a new tab)</span></a>, level AA.</p>
+<h2>Settings you can change</h2>
+<p>The Accessibility button at the top of every page opens these. They apply at once and are kept in your browser only.</p>
+<ul>
+<li>Text size: 100%, 125%, 150% or 200%</li>
+<li>Light or dark colors, or the same as your device</li>
+<li>High contrast</li>
+<li>Easier to read: more space between letters and lines, and a clearer font if your device has one</li>
+<li>Every link underlined</li>
+<li>No movement and no live updates</li>
+</ul>
+<p>There is also <a href="list.html">everything as a plain list</a>: words and links only, with no pictures of the listings, and it works without scripts.</p>
+<h2>What the pages do</h2>
+<ul>
+<li>Everything works with the keyboard alone, and you can always see where you are. Escape closes an open listing or the filter.</li>
+<li>Headings, lists and labels are marked as such. When a filter, another section or an update changes the list, the number of listings is announced to screen readers.</li>
+<li>Japanese names are marked as Japanese, so a screen reader can use the right voice.</li>
+<li>Pages can be enlarged to 400% without scrolling sideways.</li>
+<li>Device settings for dark colors, more contrast and less movement are followed.</li>
+</ul>
+<h2>Known limits</h2>
+<ul>
+<li>The site has not been audited by an outside expert, so I do not claim that it meets the guidelines in full. It was checked with automatic tests and by keyboard in December 2026.</li>
+<li>The pictures in the listings come from many places and have no description of what is in them. The words next to them say what the listing is.</li>
+<li>Linked pages, Google Maps and the GitHub forms belong to others, and may be harder to use.</li>
+</ul>
+<h2>Tell me when something does not work</h2>
+<p><a href="https://github.com/danatir/tokimachi/issues/new?template=2-something-wrong.yml" target="_blank" rel="noopener noreferrer">Say what is wrong on GitHub<span class="vh"> (opens a new tab)</span></a>: what you were trying to do, and what you use to browse. You need a free GitHub account, and what you write there is public.</p>
+</main>
+<footer class="site-footer">
+  <p>Put together automatically from public posts and web pages, so dates and details can be wrong: check the linked page before you go. Not connected to any brand, shop, event or game shown here.</p>
+  <p>Pictures and names belong to their owners. <a href="about.html#removal">Ask for a removal or a correction</a>.</p>
+  <nav aria-label="About this site"><a href="about.html">About and terms</a> <a href="about.html#privacy">Privacy</a> <a href="accessibility.html">Accessibility</a> <a href="list.html">Plain list</a></nav>
+  <p>No accounts, cookies or tracking. Map links open Google Maps (<a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener noreferrer">terms<span class="vh"> of Google Maps (opens a new tab)</span></a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy<span class="vh"> at Google (opens a new tab)</span></a>).</p>
+  <p>Made by Dan Atir. © 2026 Dan Atir. All rights reserved.</p>
+</footer>
+</body>
+</html>

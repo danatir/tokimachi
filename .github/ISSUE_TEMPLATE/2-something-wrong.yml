@@ -1,0 +1,33 @@
+name: Something is wrong / 間違いの連絡
+description: A wrong date, place, price or link, or a page that does not work. 日時・場所・価格などの間違いや、ページの不具合をお知らせください。
+title: "Wrong: "
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Which listing or page? / どの掲載・ページですか
+      description: Press Share on the listing and paste the link, or write its name. 掲載の「Share」を押してリンクを貼るか、名前を書いてください。
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about? / 内容
+      options:
+        - Date or time / 日時
+        - Place or map / 場所
+        - Price / 価格
+        - Link / リンク
+        - It is over or canceled / 終了・中止
+        - Please take it down / 削除の依頼
+        - The page is hard to use or does not work / ページが使いにくい・動かない
+        - Something else / その他
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is wrong, or what should it say? / 間違いの内容、または正しい内容
+      description: "If the page does not work: what you were trying to do, and what you use to browse. A link that shows the right information helps. This form is public. ページの不具合は、何をしようとしたかと、お使いの端末やブラウザを書いてください。このフォームの内容は誰でも読めます。"
+    validations:
+      required: true

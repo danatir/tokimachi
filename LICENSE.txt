@@ -1,0 +1,9 @@
+Copyright (c) 2026 Dan Atir. All rights reserved.
+
+The design, code and texts of Tokimachi may not be copied, changed, published or
+used elsewhere without written permission. Other GitHub users may view and fork
+this repository on GitHub, as the GitHub Terms of Service allow; nothing more is
+granted.
+
+Names, logos and pictures of events, brands and shops belong to their owners.
+Each picture is shown with a link to its source and is not covered by this notice.

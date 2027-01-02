@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem (private) / セキュリティの問題（非公開）
+    url: https://github.com/danatir/tokimachi/security
+    about: Please report a security problem here, not in a public issue. セキュリティの問題は、公開の Issue ではなくこちらからお知らせください。

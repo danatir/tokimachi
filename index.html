@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<title>Tokimachi: events, pop-ups and shops in Tokyo</title>
+<meta name="description" content="What’s on in and around Tokyo: events, pop-ups, limited drops, shops and Pokémon GO dates, in plain English with links to the source pages.">
+<link rel="canonical" href="https://danatir.github.io/tokimachi/">
+<meta name="author" content="Dan Atir">
+<meta name="robots" content="index, follow, noimageindex, max-image-preview:none">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Tokimachi">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tokimachi">
+<meta property="og:title" content="Tokimachi: events, pop-ups and shops in Tokyo">
+<meta property="og:description" content="What’s on in and around Tokyo: events, pop-ups, limited drops, shops and Pokémon GO dates, in plain English with links to the source pages.">
+<meta property="og:url" content="https://danatir.github.io/tokimachi/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://danatir.github.io/tokimachi/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tokimachi logo, a calendar with a red torii gate, and the words: Events, pop-ups and shops in Tokyo">
+<meta name="twitter:card" content="summary_large_image">
+<script src="settings.js?v=37417de4"></script>
+<link rel="stylesheet" href="style.css?v=f7956ae8">
+<link rel="license" href="about.html#copyright">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "@id": "https://danatir.github.io/tokimachi/",
+ "name": "Tokimachi",
+ "url": "https://danatir.github.io/tokimachi/",
+ "description": "What’s on in and around Tokyo: events, pop-ups, limited drops, shops and Pokémon GO dates, in plain English with links to the source pages.",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Dan Atir"
+ },
+ "copyrightHolder": {
+  "@type": "Person",
+  "name": "Dan Atir"
+ },
+ "copyrightYear": 2026
+}
+</script>
+</head>
+<body>
+<a id="skip" class="skip" href="#main">Skip to the list</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#events" aria-label="Tokimachi, events"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><g class="cal"><rect x="3.5" y="6" width="25" height="23" rx="3.5"/><path d="M3.5 12h25M10.5 3.5v5M21.5 3.5v5"/></g><path class="torii" d="M8.5 16.2Q16 14.6 23.5 16.2M10.5 19.3h11M12.5 16v10M19.5 16v10M16 15.4v3.9"/></svg></span><span class="logo-text">Tokimachi</span></a>
+    <button type="button" class="a11y-btn" data-access="open" aria-haspopup="dialog" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle class="dot" cx="12" cy="7.4" r="1.3"/><path d="M7.2 10.2q4.8 1.2 9.6 0M12 10.9v3.2M12 14.1l-2.3 4M12 14.1l2.3 4"/></svg>
+      <span>Accessibility</span>
+    </button>
+    <nav class="site-nav" aria-label="Sections">
+      <a data-tab="events" href="#events">Events <span></span></a>
+      <a data-tab="pogo" href="#pogo">Pokémon GO <span></span></a>
+      <a data-tab="shopping" href="#shopping">Shopping <span></span></a>
+      <a data-tab="places" href="#places">Places <span></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page" tabindex="-1">
+  <div class="header-page">
+    <h1 id="page-title" class="page-title">Events</h1>
+    <p id="updated" class="updated"></p>
+  </div>
+  <noscript><p class="notice">This page needs JavaScript. <a href="list.html">The plain list</a> shows everything without it.</p></noscript>
+  <p id="notice" class="notice" hidden></p>
+  <div class="controls">
+    <div class="filter-wrap">
+      <button type="button" id="filter-btn" class="filter-btn" aria-expanded="false" aria-controls="filter-panel" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg>
+        <span>Filter</span><b id="filter-count" hidden></b>
+        <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div id="filter-panel" class="filter-panel" hidden>
+        <fieldset class="fp-group" id="fp-when"><legend>When</legend><div class="fp-options"></div></fieldset>
+        <fieldset class="fp-group" id="fp-area"><legend>Location</legend><div class="fp-options"></div></fieldset>
+        <fieldset class="fp-group" id="fp-type"><legend>Category</legend><div class="fp-options"></div></fieldset>
+        <fieldset class="fp-group" id="fp-more"><legend>Show</legend><div class="fp-options"></div></fieldset>
+        <div class="fp-group" id="fp-q"><label for="q">Keywords</label><input id="q" type="search" placeholder="Name, place, brand…" autocomplete="off"></div>
+        <div class="fp-foot"><button type="button" id="fp-reset" class="btn">Reset</button><button type="button" id="fp-done" class="btn primary">Done</button></div>
+      </div>
+    </div>
+  </div>
+  <p id="status" class="vh" role="status"></p>
+  <div id="list"></div>
+</main>
+<footer class="site-footer">
+  <p>Put together automatically from public posts and web pages, so dates and details can be wrong: check the linked page before you go. Not connected to any brand, shop, event or game shown here.</p>
+  <p>Pictures and names belong to their owners. <a href="about.html#removal">Ask for a removal or a correction</a>.</p>
+  <nav aria-label="About this site"><a href="about.html">About and terms</a> <a href="about.html#privacy">Privacy</a> <a href="accessibility.html">Accessibility</a> <a href="list.html">Plain list</a></nav>
+  <p>No accounts, cookies or tracking. Map links open Google Maps (<a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener noreferrer">terms<span class="vh"> of Google Maps (opens a new tab)</span></a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy<span class="vh"> at Google (opens a new tab)</span></a>).</p>
+  <p>Made by Dan Atir. © 2026 Dan Atir. All rights reserved.</p>
+</footer>
+<button type="button" id="top" class="to-top" aria-label="Back to top" hidden>↑</button>
+<dialog id="sheet" class="sheet" aria-labelledby="d-title">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div id="detail"></div>
+  <p class="vh" role="status"></p>
+</dialog>
+<script src="app.js?v=3358e0b8" defer></script>
+</body>
+</html>
